@@ -9,3 +9,5 @@ export function sourceMetadata(root){
   const source=JSON.parse(readFileSync(path.join(root,'SOURCE.json'),'utf8'));
   return {commit:'exported-from-'+source.revision,dirty:true,updated:source.date};
 }
+
+const lintProbeUnused = 1;
