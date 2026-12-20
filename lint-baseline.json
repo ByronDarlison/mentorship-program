@@ -1,0 +1,830 @@
+[
+  {
+    "tool": "eslint",
+    "file": "runtime/followups.mjs",
+    "rule": "no-unused-vars",
+    "count": 3,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "runtime/scripts/build-emails.mjs",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "runtime/scripts/print-manual.mjs",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "runtime/tests/operating.test.mjs",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "runtime/tests/report-stale-hourly.test.mjs",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "website/design-review/render.mjs",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "website/design-review/review.js",
+    "rule": "no-redeclare",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "website/scripts/build.mjs",
+    "rule": "no-unused-vars",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "eslint",
+    "file": "website/src/site.js",
+    "rule": "no-redeclare",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "release-origin.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/administration.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/ai-budget.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/applications.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/backblaze.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/chair-notifications.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/check-in-api.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/check-in-history.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/classification-rules.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/corrections.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/email-catalog.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/email-html.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/email-replies.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/feedback.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/fixtures.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/followups.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/hourly-health.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/identifiers.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/lifecycle.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/matching.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/message-actions.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/operator-api.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/operator-connection.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/operator-server.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/operator-tools.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/outcome-storage.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/privacy.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/program-mailbox.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/recovery-cycle.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/recovery.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/retention.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/review-ai.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/review-delivery.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/review-schedule.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/scripts/authorize-mailbox.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/scripts/build-emails.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/scripts/print-manual.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/scripts/report-stale-hourly.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/scripts/seed-review.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/templates.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/administration.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/applications.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/authorize-mailbox.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/backblaze.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/browser-check.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/chair-notifications.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/check-in-browser.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/check-in-history.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/email-closing.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/email-replies.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/feedback.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/followups.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/hourly-health.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/message-actions.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/operating.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/operator-backup.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/operator-connection.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/operator-server.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/operator-tools.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/recommendations.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/recovery-cycle.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/recovery.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/remaining-administration.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/report-stale-hourly.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/retention.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/review-ai.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/review-delivery.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/tests/templates.test.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/training-calendar.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "runtime/worker.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/design-review/applications.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/design-review/render.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/design-review/review.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/design-review/serve.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/design-review/visuals.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/scripts/build.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/scripts/serve.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/src/application.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/src/check-in-content.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/src/internal-notes.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/src/render.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/src/routes.mjs",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  },
+  {
+    "tool": "prettier",
+    "file": "website/src/site.js",
+    "rule": "unformatted",
+    "count": 1,
+    "issue": "ByronDarlison/ai-config#2556",
+    "expires": "2027-03-31",
+    "reason": "Existing finding on main on 20-Dec-2026, recorded by Work Card software-engine#777; fix under the owning issue."
+  }
+]
