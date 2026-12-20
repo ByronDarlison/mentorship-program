@@ -35,6 +35,8 @@ def typecheck_copy(tmp_path):
     missing = []
     if not (ROOT / "node_modules" / ".bin" / "tsc").is_file():
         missing.append("TypeScript (run npm ci)")
+    if not shutil.which("mypy"):
+        missing.append("mypy")
     if (ROOT / "lint/package-lock.json").is_file() and not (
         ROOT / "lint/node_modules/@eslint/js"
     ).is_dir():
@@ -111,10 +113,22 @@ def test_clean_copy_passes(typecheck_copy):
     "case,filename,source,expected",
     [
         (
+            "mypy-argument-type",
+            "typecheck-probe.py",
+            'def takes_int(value: int) -> int:\n    return value\n\ntakes_int("wrong")\n',
+            "Unbaselined error: mypy typecheck-probe.py arg-type",
+        ),
+        (
             "tsc-argument-count",
             "typecheck-probe.mjs",
             "function identity(value) { return value; }\nidentity(1, 2);\n",
             "Unbaselined error: tsc typecheck-probe.mjs TS2554",
+        ),
+        (
+            "tsc-tsx-type",
+            "typecheck-probe.tsx",
+            'const value: number = "wrong";\nexport { value };\n',
+            "Unbaselined error: tsc typecheck-probe.tsx TS2322",
         ),
     ],
 )
@@ -131,16 +145,17 @@ def test_planted_fault_fails(typecheck_copy, case, filename, source, expected):
 
 
 @pytest.mark.parametrize(
-    "case", ["expired", "stale", "late-expiry", "invalid-issue", "duplicate"]
+    "case",
+    ["expired", "stale", "late-expiry", "invalid-issue", "foreign-issue", "duplicate"],
 )
 def test_baseline_fault_fails(typecheck_copy, case):
     root, env = typecheck_copy
     path = root / "typecheck-baseline.json"
     entries = json.loads(path.read_text())
     if not entries:
-        filename = "typecheck-probe.mjs"
-        source = "function identity(value) { return value; }\nidentity(1, 2);\n"
-        tool, code = "tsc", "TS2554"
+        filename = "typecheck-probe.py"
+        source = 'def takes_int(value: int) -> int:\n    return value\n\ntakes_int("wrong")\n'
+        tool, code = "mypy", "arg-type"
         (root / filename).write_text(source)
         subprocess.run(
             ["git", "update-index", "--add", "--", filename],
@@ -171,6 +186,8 @@ def test_baseline_fault_fails(typecheck_copy, case):
             entry["expires"] = "2027-04-01"
         elif case == "invalid-issue":
             entry["issue"] = "follow up later"
+        elif case == "foreign-issue":
+            entry["issue"] = "ByronDarlison/software-engine#774"
         else:
             entries.append(entry.copy())
         expected = "Invalid or duplicate baseline entry:"

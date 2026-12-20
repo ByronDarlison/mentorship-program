@@ -30,7 +30,7 @@ jobs:
 
       - name: Install pinned type checkers
         run: |
-          python3 -m pip install pytest==8.4.2
+          python3 -m pip install mypy==2.5.0 pytest==8.4.2
           npm ci
           # The standard linters have a separate locked Node package.
           if [ -f lint/package-lock.json ]; then npm ci --prefix lint; fi

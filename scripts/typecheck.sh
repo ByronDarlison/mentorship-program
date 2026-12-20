@@ -26,12 +26,17 @@ def run(command, cwd=None):
 
 
 def pinned_tool(name, version):
-    binary = root / "node_modules" / ".bin" / name
-    if not binary.is_file():
-        raise RuntimeError(f"{name} is missing. Run npm ci in the repository root.")
-    command = [str(binary)]
+    if name == "tsc":
+        binary = root / "node_modules" / ".bin" / name
+        if not binary.is_file():
+            raise RuntimeError(f"{name} is missing. Run npm ci in the repository root.")
+        command = [str(binary)]
+    elif shutil.which(name):
+        command = [name]
+    else:
+        raise RuntimeError(f"{name} {version} is missing. Install the pinned dependencies from the Type check workflow.")
     result = run([*command, "--version"])
-    prefix = "Version"
+    prefix = "mypy" if name == "mypy" else "Version"
     if result.returncode or result.stdout.split()[:2] != [prefix, version]:
         raise RuntimeError(
             f"Expected {name} {version}; version check returned "
@@ -44,14 +49,16 @@ def tracked_sources():
     result = subprocess.run(
         ["git", "ls-files", "--cached", "-z"], capture_output=True, check=True
     )
-    javascript = []
+    python, javascript = [], []
     for filename in sorted(set(os.fsdecode(result.stdout).split("\0")) - {""}):
         if "node_modules" in Path(filename).parts:
             continue  # Installed or vendored Node dependencies.
         path = Path(filename)
-        if path.suffix in {".js", ".mjs", ".cjs", ".ts"}:
+        if path.suffix in {".py", ".pyi"}:
+            python.append(filename)
+        elif path.suffix in {".js", ".mjs", ".cjs", ".ts", ".tsx"}:
             javascript.append(filename)
-    return javascript
+    return python, javascript
 
 
 def diagnostic(tool, filename, code, line, message, paths, source_root=root):
@@ -73,6 +80,56 @@ def check_status(tool, result, count, error_statuses):
         )
     if bool(result.returncode) != bool(count):
         raise RuntimeError(f"{tool} exit status disagrees with its diagnostic count")
+
+
+def check_mypy(command, paths):
+    if not paths:
+        print("mypy: 0 files")
+        return
+    result = run(
+        [
+            *command,
+            "--config-file=",
+            "--no-color-output",
+            "--no-incremental",
+            "--cache-dir=/dev/null",
+            "--",
+            *paths,
+        ]
+    )
+    count = 0
+    summary = None
+    for line in result.stdout.splitlines():
+        match = re.fullmatch(r"(.+):(\d+): error: (.+?)\s+\[([a-z][a-z0-9-]*)\]", line)
+        if match:
+            filename, number, message, code = match.groups()
+            diagnostic("mypy", filename, code, number, message, paths)
+            count += 1
+        elif re.fullmatch(r".+:\d+: note: .*", line):
+            continue
+        elif re.fullmatch(
+            r"Found \d+ errors? in \d+ files? \(checked \d+ source files?\)", line
+        ) or re.fullmatch(r"Success: no issues found in \d+ source files?", line):
+            if summary is not None:
+                raise RuntimeError("mypy returned multiple summaries")
+            summary = line
+        else:
+            raise RuntimeError(f"Unrecognised mypy output: {line}")
+    check_status("mypy", result, count, (1,))
+    error_files = len({filename for tool, filename, _ in findings if tool == "mypy"})
+    if count:
+        expected = (
+            f"Found {count} error{'s' if count != 1 else ''} in "
+            f"{error_files} file{'s' if error_files != 1 else ''} "
+            f"(checked {len(paths)} source file{'s' if len(paths) != 1 else ''})"
+        )
+    else:
+        expected = f"Success: no issues found in {len(paths)} source file{'s' if len(paths) != 1 else ''}"
+    if summary != expected:
+        raise RuntimeError(
+            f"mypy summary disagrees with its diagnostics or input count: {summary}"
+        )
+    print(f"mypy: {len(paths)} files, {count} errors")
 
 
 def check_tsc(command, paths):
@@ -152,12 +209,12 @@ def check_tsc_sources(command, paths, source_root):
     print(f"tsc: {len(paths)} files, {count} errors")
 
 
-def reconcile_baseline(javascript):
+def reconcile_baseline(python, javascript):
     entries = json.loads(Path("typecheck-baseline.json").read_text())
     if not isinstance(entries, list):
         raise TypeError("typecheck-baseline.json must contain a list of entries")
-    sources = {"tsc": set(javascript)}
-    codes = {"tsc": r"TS[0-9]{4,5}"}
+    sources = {"mypy": set(python), "tsc": set(javascript)}
+    codes = {"mypy": r"[a-z][a-z0-9-]*", "tsc": r"TS[0-9]{4,5}"}
     today = datetime.now(timezone.utc).date()
     expected = Counter()
     failed = False
@@ -184,7 +241,7 @@ def reconcile_baseline(javascript):
             or count <= 0
             or not entry["reason"].strip()
             or not re.fullmatch(
-                r"[A-Za-z0-9-]+/[A-Za-z0-9_.-]+#[1-9]\d*", entry["issue"]
+                r"ByronDarlison/mentorship-program#[1-9]\d*", entry["issue"]
             )
             or expiry.isoformat() != entry["expires"]
             or expiry > date(2027, 3, 31)
@@ -217,10 +274,12 @@ def reconcile_baseline(javascript):
 
 
 def main():
+    mypy = pinned_tool("mypy", "2.5.0")
     tsc = pinned_tool("tsc", "7.1.2")
-    javascript = tracked_sources()
+    python, javascript = tracked_sources()
+    check_mypy(mypy, python)
     check_tsc(tsc, javascript)
-    if reconcile_baseline(javascript):
+    if reconcile_baseline(python, javascript):
         print("Type check: PASS")
         return 0
     print("Type check: FAIL", file=sys.stderr)
