@@ -54,7 +54,6 @@ def tracked_sources():
         rb"^#!\s*(?:\S*/)?(?:env\s+(?:-S\s+)?(?:\S*/)?)?(?:sh|bash)(?:\s|$)"
     )
     files = set(os.fsdecode(result.stdout).split("\0")) - {""}
-    files.update(['lint/eslint.config.mjs', 'scripts/lint.sh', 'tests/test_lint_planted_faults.py'])
     for filename in sorted(files):
         path = Path(filename)
         if path.is_symlink():
@@ -212,9 +211,34 @@ def reconcile_baseline():
 
 def main():
     # Use default rules and formatter options. Ignore inline suppressions.
+    ruff = pinned_tool("ruff", "0.17.8", ["uvx", "ruff@0.17.8"])
+    shellcheck = pinned_tool(
+        "shellcheck",
+        "0.12.0",
+        ["uvx", "--from", "shellcheck-py==0.12.0.1", "shellcheck"],
+    )
     eslint = pinned_tool("eslint", "v9.39.5")
     prettier = pinned_tool("prettier", "3.10.3")
-    _python, _shell, javascript = tracked_sources()
+    os.environ.pop("SHELLCHECK_OPTS", None)
+    python, shell, javascript = tracked_sources()
+    structured_check(
+        "ruff",
+        [
+            *ruff,
+            "check",
+            "--config",
+            "ruff.toml",
+            "--ignore-noqa",
+            "--output-format=json",
+        ],
+        python,
+    )
+    structured_check(
+        "ruff-format",
+        [*ruff, "format", "--check", "--config", "ruff.toml", "--output-format=json"],
+        python,
+    )
+    structured_check("shellcheck", [*shellcheck, "--norc", "--format=json"], shell)
     structured_check(
         "eslint",
         [

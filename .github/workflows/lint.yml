@@ -30,6 +30,7 @@ jobs:
 
       - name: Install pinned linters
         run: |
+          python3 -m pip install ruff==0.17.8 shellcheck-py==0.12.0.1
           npm ci --prefix lint
 
       - name: Run standard linters
