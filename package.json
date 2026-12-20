@@ -21,8 +21,10 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20260906.1",
     "@modelcontextprotocol/sdk": "1.30.0",
+    "@types/node": "22.20.8",
     "miniflare": "5.20260903.0-alpha",
     "playwright": "1.63.0",
+    "typescript": "7.1.2",
     "wrangler": "^4.129.0"
   }
 }

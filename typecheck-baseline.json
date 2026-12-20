@@ -1,0 +1,677 @@
+[
+  {
+    "tool": "tsc",
+    "file": "runtime/backblaze.mjs",
+    "code": "TS2339",
+    "count": 10,
+    "reason": "Property 'failureClass' does not exist on type 'StorageFailure'. Property 'keyId' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; random?: ...; sleep?: typeof setTimeout; }'. Property 'applicationKey' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; random?: ...; sleep?: typeof setTimeout; }'. Property 'bucketId' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; random?: ...; sleep?: typeof setTimeout; }'. Property 'bucketName' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; random?: ...; sleep?: typeof setTimeout; }'. Property 'customMetadata' does not exist on type 'object'. Property 'prefix' does not exist on type '{ limit?: number; }'. Property 'cursor' does not exist on type '{ limit?: number; }'. Property 'key' does not exist on type 'object'. Property 'fileId' does not exist on type 'object'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/check-in-api.mjs",
+    "code": "TS2339",
+    "count": 1,
+    "reason": "Property 'classify' does not exist on type '{ mode?: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/email-replies.mjs",
+    "code": "TS2339",
+    "count": 2,
+    "reason": "Property 'classify' does not exist on type '{ fixturesOnly?: boolean; interpret?: (text: any, request: any, plannedDate: any) => { outcome: string; date: any; answers?: undefined; needsChair?: undefined; } | { date?: undefined; outcome: string; answers?: undefined; needsChair?: undefined; } | ... | ... | ... | ...; }'. Property 'reviewRecipient' does not exist on type '{ fixturesOnly?: boolean; interpret?: (text: any, request: any, plannedDate: any) => { outcome: string; date: any; answers?: undefined; needsChair?: undefined; } | { date?: undefined; outcome: string; answers?: undefined; needsChair?: undefined; } | ... | ... | ... | ...; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/email-replies.mjs",
+    "code": "TS2554",
+    "count": 1,
+    "reason": "Expected 0-3 arguments, but got 4.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/followups.mjs",
+    "code": "TS2339",
+    "count": 1,
+    "reason": "Property 'renderMessage' does not exist on type '{ delivery?: boolean; inboxHealthy?: boolean; mode?: string; now?: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/followups.mjs",
+    "code": "TS2554",
+    "count": 1,
+    "reason": "Expected 0-2 arguments, but got 3.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/hourly-health.mjs",
+    "code": "TS2339",
+    "count": 3,
+    "reason": "Property 'startedBy' does not exist on type '{ status: string; } | { status: any; id: any; sequence: any; at: any; expiry?: any; startedBy?: any; }'. Property 'id' does not exist on type '{ status: string; } | { status: any; id: any; sequence: any; at: any; expiry?: any; startedBy?: any; }' (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/operator-api.mjs",
+    "code": "TS2353",
+    "count": 1,
+    "reason": "Object literal may only specify known properties, and 'apiKey' does not exist in type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; fixturesOnly?: boolean; spendingVerified?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/operator-server.mjs",
+    "code": "TS2353",
+    "count": 1,
+    "reason": "Object literal may only specify known properties, and 'callBackend' does not exist in type '{ chatActionsEnabled?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/operator-tools.mjs",
+    "code": "TS2339",
+    "count": 3,
+    "reason": "Property 'callBackend' does not exist on type '{ chatActionsEnabled?: boolean; }'. Property 'subject' does not exist on type 'unknown'. Property 'body' does not exist on type 'unknown'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/operator-tools.mjs",
+    "code": "TS2345",
+    "count": 1,
+    "reason": "Argument of type 'unknown' is not assignable to parameter of type 'PropertyKey'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/operator-tools.mjs",
+    "code": "TS2538",
+    "count": 2,
+    "reason": "Type 'unknown' cannot be used as an index type (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/operator-tools.mjs",
+    "code": "TS2698",
+    "count": 1,
+    "reason": "Spread types may only be created from object types.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/program-mailbox.mjs",
+    "code": "TS2339",
+    "count": 6,
+    "reason": "Property 'mailbox' does not exist on type '{ connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init?: RequestInit): Promise<...>; }; mode?: string; }'. Property 'chairEmail' does not exist on type '{ connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init?: RequestInit): Promise<...>; }; mode?: string; }'. Property 'clientId' does not exist on type '{ connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init?: RequestInit): Promise<...>; }; mode?: string; }'. Property 'clientSecret' does not exist on type '{ connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init?: RequestInit): Promise<...>; }; mode?: string; }'. Property 'refreshToken' does not exist on type '{ connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init?: RequestInit): Promise<...>; }; mode?: string; }'. Property 'reviewRecipient' does not exist on type '{ connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init?: RequestInit): Promise<...>; }; mode?: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/recovery-cycle.mjs",
+    "code": "TS2339",
+    "count": 8,
+    "reason": "Property 'prefix' does not exist on type '{}'. Property 'cursor' does not exist on type '{}'. Property 'limit' does not exist on type '{}'. Property 'failureClass' does not exist on type 'Error' (2 occurrences). Property 'repairPendingId' does not exist on type '{}'. Property 'startedBy' does not exist on type '{}'. Property 'failureClass' does not exist on type 'InputError'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/recovery-cycle.mjs",
+    "code": "TS2353",
+    "count": 1,
+    "reason": "Object literal may only specify known properties, and 'keyId' does not exist in type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; random?: ...; sleep?: typeof setTimeout; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/recovery.mjs",
+    "code": "TS2339",
+    "count": 1,
+    "reason": "Property 'latestPrivacyCheckpoint' does not exist on type '{ standby?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/review-ai.mjs",
+    "code": "TS2339",
+    "count": 2,
+    "reason": "Property 'apiKey' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; fixturesOnly?: boolean; spendingVerified?: boolean; }'. Property 'db' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; fixturesOnly?: boolean; spendingVerified?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/review-delivery.mjs",
+    "code": "TS2339",
+    "count": 3,
+    "reason": "Property 'recipient' does not exist on type '{ enabled?: boolean; inboxHealthy?: boolean; mode?: string; reconcileOnly?: boolean; }'. Property 'mailbox' does not exist on type '{ enabled?: boolean; inboxHealthy?: boolean; mode?: string; reconcileOnly?: boolean; }'. Property 'chairEmail' does not exist on type '{ enabled?: boolean; inboxHealthy?: boolean; mode?: string; reconcileOnly?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/review-schedule.mjs",
+    "code": "TS2353",
+    "count": 5,
+    "reason": "Object literal may only specify known properties, and 'mailbox' does not exist in type '{ connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init?: RequestInit): Promise<...>; }; mode?: string; }'. Object literal may only specify known properties, and 'mailbox' does not exist in type '{ enabled?: boolean; inboxHealthy?: boolean; mode?: string; reconcileOnly?: boolean; }' (2 occurrences). Object literal may only specify known properties, and 'apiKey' does not exist in type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; fixturesOnly?: boolean; spendingVerified?: boolean; }'. Object literal may only specify known properties, and 'renderMessage' does not exist in type '{ delivery?: boolean; inboxHealthy?: boolean; mode?: string; now?: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/scripts/report-stale-hourly.mjs",
+    "code": "TS2339",
+    "count": 3,
+    "reason": "Property 'statusUrl' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; title?: string; }'. Property 'repo' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; title?: string; }'. Property 'token' does not exist on type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; title?: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/templates.mjs",
+    "code": "TS2307",
+    "count": 1,
+    "reason": "Cannot find module '../website/dist/check-in-config.json' or its corresponding type declarations.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/administration.test.mjs",
+    "code": "TS2307",
+    "count": 1,
+    "reason": "Cannot find module '../../website/dist/application-config.json' or its corresponding type declarations.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/applications.test.mjs",
+    "code": "TS2307",
+    "count": 1,
+    "reason": "Cannot find module '../../website/dist/application-config.json' or its corresponding type declarations.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/applications.test.mjs",
+    "code": "TS2339",
+    "count": 1,
+    "reason": "Property 'status' does not exist on type 'unknown'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/applications.test.mjs",
+    "code": "TS2345",
+    "count": 1,
+    "reason": "Argument of type 'unknown' is not assignable to parameter of type 'string'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/authorize-mailbox.test.mjs",
+    "code": "TS2345",
+    "count": 6,
+    "reason": "Argument of type '(url: any, init?: {}) => Promise<{ ok: boolean; status: any; json: () => Promise<any>; }>' is not assignable to parameter of type '{ (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }' (6 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/authorize-mailbox.test.mjs",
+    "code": "TS2741",
+    "count": 4,
+    "reason": "Property 'signal' is missing in type '{ config: { clientId: string; clientSecret: string; }; session: { verifier: string; challenge: string; method: string; state: string; claimed: boolean; }; fetchImpl: (url: any, init?: {}) => Promise<{ ok: boolean; status: any; json: ...; }>; saveCredentials: ...; onDone: ...; }' but required in type '{ config: any; fetchImpl: any; onDone: any; saveCredentials: any; session: any; signal: any; }' (3 occurrences). Property 'signal' is missing in type '{ config: { clientId: string; clientSecret: string; }; session: { verifier: string; challenge: string; method: string; state: string; claimed: boolean; }; fetchImpl: () => Promise<never>; saveCredentials: ...; onDone: ...; }' but required in type '{ config: any; fetchImpl: any; onDone: any; saveCredentials: any; session: any; signal: any; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/backblaze.test.mjs",
+    "code": "TS2322",
+    "count": 1,
+    "reason": "Type '{ mode: string; algorithm?: undefined; } | { mode: string; algorithm: string; }' is not assignable to type '{ mode: string; algorithm: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/backblaze.test.mjs",
+    "code": "TS2339",
+    "count": 2,
+    "reason": "Property 'sha1' does not exist on type '{ fileId?: string; key?: string; metadata?: { sha256: string; }; status?: number; }'. Property 'sha1' does not exist on type '{ encryption?: { mode: string; algorithm: string; }; fileId?: string; key?: string; text?: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/backblaze.test.mjs",
+    "code": "TS2353",
+    "count": 9,
+    "reason": "Object literal may only specify known properties, and 'sha1' does not exist in type '{ fileId?: string; key?: string; metadata?: { sha256: string; }; status?: number; }' (2 occurrences). Object literal may only specify known properties, and 'prefix' does not exist in type '{ limit?: number; }' (7 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/backblaze.test.mjs",
+    "code": "TS2741",
+    "count": 1,
+    "reason": "Property '__promisify__' is missing in type '(resolve: any) => any' but required in type 'typeof setTimeout'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/browser-check.mjs",
+    "code": "TS2339",
+    "count": 1,
+    "reason": "Property 'disabled' does not exist on type 'Element'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/chair-notifications.test.mjs",
+    "code": "TS2345",
+    "count": 2,
+    "reason": "Argument of type 'unknown' is not assignable to parameter of type 'string' (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/chair-notifications.test.mjs",
+    "code": "TS2353",
+    "count": 2,
+    "reason": "Object literal may only specify known properties, and 'recipient' does not exist in type '{ enabled?: boolean; inboxHealthy?: boolean; mode?: string; reconcileOnly?: boolean; }' (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/email-replies.test.mjs",
+    "code": "TS2322",
+    "count": 8,
+    "reason": "Type '\"old\"' is not assignable to type '`${string}-${string}-${string}-${string}-${string}`'. Type '\"new\"' is not assignable to type '`${string}-${string}-${string}-${string}-${string}`'. Type '\"other\"' is not assignable to type '`${string}-${string}-${string}-${string}-${string}`'. Type '() => Promise<void>' is not assignable to type '(text: any, request: any, plannedDate: any) => { outcome: string; date: any; answers?: undefined; needsChair?: undefined; } | { date?: undefined; outcome: string; answers?: undefined; needsChair?: undefined; } | ... | ... | ... | ...'. Type 'Promise<{ outcome: string; date: string; }>' is not assignable to type '{ outcome: string; date: any; answers?: undefined; needsChair?: undefined; } | { date?: undefined; outcome: string; answers?: undefined; needsChair?: undefined; } | { date?: undefined; outcome: string; needsChair: boolean; answers?: undefined; } | ... | ... | ...' (3 occurrences). Type 'Promise<{ outcome: string; date: string; needsChair: boolean; }>' is not assignable to type '{ outcome: string; date: any; answers?: undefined; needsChair?: undefined; } | { date?: undefined; outcome: string; answers?: undefined; needsChair?: undefined; } | { date?: undefined; outcome: string; needsChair: boolean; answers?: undefined; } | ... | ... | ...'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/email-replies.test.mjs",
+    "code": "TS2345",
+    "count": 2,
+    "reason": "Argument of type '{ fixturesOnly: boolean; interpret: (answer: any) => Promise<{ answers: { meetings: number; value: string; contact: boolean; }; }>; classify: () => Promise<{ status: string; classification: string; conditions: string; }>; }' is not assignable to parameter of type '{ fixturesOnly?: boolean; interpret?: (text: any, request: any, plannedDate: any) => { outcome: string; date: any; answers?: {}; needsChair?: undefined; } | { date?: undefined; outcome: string; answers?: {}; needsChair?: undefined; } | ... | ... | ... | ...; }' (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/email-replies.test.mjs",
+    "code": "TS2353",
+    "count": 3,
+    "reason": "Object literal may only specify known properties, and 'renderMessage' does not exist in type '{ delivery?: boolean; inboxHealthy?: boolean; mode?: string; now?: string; }'. Object literal may only specify known properties, and 'mailbox' does not exist in type '{ connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init?: RequestInit): Promise<...>; }; mode?: string; }'. Object literal may only specify known properties, and 'apiKey' does not exist in type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; fixturesOnly?: boolean; spendingVerified?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/email-replies.test.mjs",
+    "code": "TS2739",
+    "count": 5,
+    "reason": "Type '{ readMessages: () => Promise<{ id: `${string}-${string}-${string}-${string}-${string}`; internalDate: string; labelIds: string[]; payload: { mimeType: string; headers: any[]; body: { data: string; }; }; }[]>; }' is missing the following properties from type '{ readMessages(): Promise<any[]>; send(message: any): Promise<{ id: any; reference: string; rfcMessageId: string; to: any; sentAt: string; }>; findSent(message: any): Promise<...>; }': send, findSent (3 occurrences). Type '{ readMessages: () => Promise<never>; }' is missing the following properties from type '{ readMessages(): Promise<any[]>; send(message: any): Promise<{ id: any; reference: string; rfcMessageId: string; to: any; sentAt: string; }>; findSent(message: any): Promise<...>; }': send, findSent. Type '{ readMessages: () => Promise<any[]>; }' is missing the following properties from type '{ readMessages(): Promise<any[]>; send(message: any): Promise<{ id: any; reference: string; rfcMessageId: string; to: any; sentAt: string; }>; findSent(message: any): Promise<...>; }': send, findSent.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/followups.test.mjs",
+    "code": "TS2339",
+    "count": 3,
+    "reason": "Property 'includes' does not exist on type 'unknown'. Property 'status' does not exist on type 'unknown'. Property 'message' does not exist on type 'unknown'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/followups.test.mjs",
+    "code": "TS2345",
+    "count": 3,
+    "reason": "Argument of type 'unknown' is not assignable to parameter of type 'string' (3 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/followups.test.mjs",
+    "code": "TS2353",
+    "count": 4,
+    "reason": "Object literal may only specify known properties, and 'renderMessage' does not exist in type '{ delivery?: boolean; inboxHealthy?: boolean; mode?: string; now?: string; }' (4 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/followups.test.mjs",
+    "code": "TS2554",
+    "count": 7,
+    "reason": "Expected 0 arguments, but got 1 (7 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/hourly-health.test.mjs",
+    "code": "TS2322",
+    "count": 28,
+    "reason": "Type '() => Promise<{ changed: number; held: false; mailStatus: string; }>' is not assignable to type '(env: any, now: any, { mailboxFactory }?: { mailboxFactory?: ({ mailbox, chairEmail, clientId, clientSecret, refreshToken, connectionVerified, deliveryVerified, reviewRecipient, mode, fetcher }?: { connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): P...' (3 occurrences). Type '() => { send: (message: any) => Promise<{ id: string; reference: any; rfcMessageId: string; to: any; sentAt: string; }>; }' is not assignable to type '({ mailbox, chairEmail, clientId, clientSecret, refreshToken, connectionVerified, deliveryVerified, reviewRecipient, mode, fetcher }?: { connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | ... 1 more ... | URL, init...' (15 occurrences). Type '() => Promise<{ changed: number; }>' is not assignable to type '(env: any, now: any, { mailboxFactory }?: { mailboxFactory?: ({ mailbox, chairEmail, clientId, clientSecret, refreshToken, connectionVerified, deliveryVerified, reviewRecipient, mode, fetcher }?: { connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): P...' (2 occurrences). Type '() => Promise<{ changed: number; held: boolean; mailStatus: string; errors: any[]; alertFailures: any[]; }>' is not assignable to type '(env: any, now: any, { mailboxFactory }?: { mailboxFactory?: ({ mailbox, chairEmail, clientId, clientSecret, refreshToken, connectionVerified, deliveryVerified, reviewRecipient, mode, fetcher }?: { connectionVerified?: boolean; deliveryVerified?: boolean; fetcher?: { (input: URL | RequestInfo, init?: RequestInit): P...' (8 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/hourly-health.test.mjs",
+    "code": "TS2739",
+    "count": 2,
+    "reason": "Type '{}' is missing the following properties from type '{ versions: any[]; get(key: any): Promise<{ key: any; fileId: any; size: any; uploadedAt: any; contentSha1: string; customMetadata: any; text: () => Promise<any>; }>; put(key: any, text: any, options?: ...): Promise<...>; listVersions({ prefix, cursor, limit }: { ...; }): Promise<...>; deleteVersion({ key, fileId }:...': versions, get, put, listVersions, deleteVersion (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/message-actions.test.mjs",
+    "code": "TS2339",
+    "count": 1,
+    "reason": "Property 'status' does not exist on type 'unknown'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/operating.test.mjs",
+    "code": "TS2339",
+    "count": 1,
+    "reason": "Property 'classification' does not exist on type '{ status: string; reason: string; } | { classification: any; conditions: any; reason?: undefined; status: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/operating.test.mjs",
+    "code": "TS2353",
+    "count": 4,
+    "reason": "Object literal may only specify known properties, and 'chairEmail' does not exist in type '{ enabled?: boolean; inboxHealthy?: boolean; mode?: string; reconcileOnly?: boolean; }'. Object literal may only specify known properties, and 'db' does not exist in type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; fixturesOnly?: boolean; spendingVerified?: boolean; }'. Object literal may only specify known properties, and 'renderMessage' does not exist in type '{ delivery?: boolean; inboxHealthy?: boolean; mode?: string; now?: string; }'. Object literal may only specify known properties, and 'classify' does not exist in type '{ mode?: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/operator-backup.test.mjs",
+    "code": "TS2339",
+    "count": 6,
+    "reason": "Property 'status' does not exist on type 'unknown' (4 occurrences). Property 'message' does not exist on type 'unknown' (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/operator-connection.test.mjs",
+    "code": "TS2345",
+    "count": 1,
+    "reason": "Argument of type '(request: { method: \"elicitation/create\"; params?: { _meta?: { [x: string]: unknown; progressToken?: string | number; \"io.modelcontextprotocol/related-task\"?: { taskId: string; }; }; task?: { ttl?: number; }; mode?: \"form\"; message: string; requestedSchema: ...; } | ...; }) => Promise<...>' is not assignable to parameter of type '(request: { method: \"elicitation/create\"; params?: { _meta?: { [x: string]: unknown; progressToken?: string | number; \"io.modelcontextprotocol/related-task\"?: { taskId: string; }; }; task?: { ttl?: number; }; mode?: \"form\"; message: string; requestedSchema: ...; } | ...; }, extra: RequestHandlerExtra<...>) => Promis...'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/operator-tools.test.mjs",
+    "code": "TS2339",
+    "count": 9,
+    "reason": "Property 'status' does not exist on type 'unknown' (8 occurrences). Property 'message' does not exist on type 'unknown'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/operator-tools.test.mjs",
+    "code": "TS2353",
+    "count": 13,
+    "reason": "Object literal may only specify known properties, and 'callBackend' does not exist in type '{ chatActionsEnabled?: boolean; }' (13 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/recovery-cycle.test.mjs",
+    "code": "TS2339",
+    "count": 3,
+    "reason": "Property 'startedBy' does not exist on type '{ status: string; } | { status: any; id: any; sequence: any; at: any; expiry?: any; startedBy?: any; }'. Property 'id' does not exist on type '{ status: string; } | { status: any; id: any; sequence: any; at: any; expiry?: any; startedBy?: any; }'. Property 'status' does not exist on type 'unknown'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/recovery-cycle.test.mjs",
+    "code": "TS2353",
+    "count": 1,
+    "reason": "Object literal may only specify known properties, and 'latestPrivacyCheckpoint' does not exist in type '{ standby?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/recovery.test.mjs",
+    "code": "TS2339",
+    "count": 2,
+    "reason": "Property 'status' does not exist on type 'unknown'. Property 'message' does not exist on type 'unknown'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/recovery.test.mjs",
+    "code": "TS2353",
+    "count": 10,
+    "reason": "Object literal may only specify known properties, and 'latestPrivacyCheckpoint' does not exist in type '{ standby?: boolean; }' (6 occurrences). Object literal may only specify known properties, and 'latestDeletionLedger' does not exist in type '{ standby?: boolean; }'. Object literal may only specify known properties, and 'renderMessage' does not exist in type '{ delivery?: boolean; inboxHealthy?: boolean; mode?: string; now?: string; }' (3 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/recovery.test.mjs",
+    "code": "TS2538",
+    "count": 3,
+    "reason": "Type '{ application_id: string; }' cannot be used as an index type. Type '{ subject_id: string; }' cannot be used as an index type. Type '{ subjects: string; }' cannot be used as an index type.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/remaining-administration.test.mjs",
+    "code": "TS2339",
+    "count": 3,
+    "reason": "Property 'status' does not exist on type 'unknown' (3 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/remaining-administration.test.mjs",
+    "code": "TS2353",
+    "count": 2,
+    "reason": "Object literal may only specify known properties, and 'renderMessage' does not exist in type '{ delivery?: boolean; inboxHealthy?: boolean; mode?: string; now?: string; }'. Object literal may only specify known properties, and 'apiKey' does not exist in type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; fixturesOnly?: boolean; spendingVerified?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/report-stale-hourly.test.mjs",
+    "code": "TS2353",
+    "count": 3,
+    "reason": "Object literal may only specify known properties, and 'statusUrl' does not exist in type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; title?: string; }' (3 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/retention.test.mjs",
+    "code": "TS2339",
+    "count": 1,
+    "reason": "Property 'status' does not exist on type 'unknown'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/retention.test.mjs",
+    "code": "TS2345",
+    "count": 1,
+    "reason": "Argument of type 'unknown' is not assignable to parameter of type 'string'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/retention.test.mjs",
+    "code": "TS2353",
+    "count": 5,
+    "reason": "Object literal may only specify known properties, and 'renderMessage' does not exist in type '{ delivery?: boolean; inboxHealthy?: boolean; mode?: string; now?: string; }'. Object literal may only specify known properties, and 'latestPrivacyCheckpoint' does not exist in type '{ standby?: boolean; }' (3 occurrences). Object literal may only specify known properties, and 'latestDeletionLedger' does not exist in type '{ standby?: boolean; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/review-ai.test.mjs",
+    "code": "TS2339",
+    "count": 4,
+    "reason": "Property 'classification' does not exist on type '{ status: string; reason: string; } | { classification: any; conditions: any; reason?: undefined; status: string; }' (3 occurrences). Property 'conditions' does not exist on type '{ status: string; reason: string; } | { classification: any; conditions: any; reason?: undefined; status: string; }'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/review-ai.test.mjs",
+    "code": "TS2353",
+    "count": 8,
+    "reason": "Object literal may only specify known properties, and 'apiKey' does not exist in type '{ fetcher?: { (input: URL | RequestInfo, init?: RequestInit): Promise<Response>; (input: string | Request | URL, init?: RequestInit): Promise<...>; }; fixturesOnly?: boolean; spendingVerified?: boolean; }' (8 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/review-delivery.test.mjs",
+    "code": "TS2322",
+    "count": 1,
+    "reason": "Type '(m: any) => Promise<{ id: string; sentAt: string; reference: any; rfcMessageId: any; to: any; }>' is not assignable to type '() => Promise<void>'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/review-delivery.test.mjs",
+    "code": "TS2353",
+    "count": 7,
+    "reason": "Object literal may only specify known properties, and 'mailbox' does not exist in type '{ enabled?: boolean; inboxHealthy?: boolean; mode?: string; reconcileOnly?: boolean; }'. Object literal may only specify known properties, and 'recipient' does not exist in type '{ enabled?: boolean; inboxHealthy?: boolean; mode?: string; reconcileOnly?: boolean; }' (6 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/tests/templates.test.mjs",
+    "code": "TS2307",
+    "count": 1,
+    "reason": "Cannot find module '../../website/dist/check-in-config.json' or its corresponding type declarations.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/training-calendar.mjs",
+    "code": "TS2307",
+    "count": 1,
+    "reason": "Cannot find module '../website/dist/check-in-config.json' or its corresponding type declarations.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "runtime/worker.mjs",
+    "code": "TS2307",
+    "count": 1,
+    "reason": "Cannot find module '../website/dist/application-config.json' or its corresponding type declarations.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "website/design-review/render.mjs",
+    "code": "TS2339",
+    "count": 2,
+    "reason": "Property 'startsWith' does not exist on type 'string | number'. Property 'slice' does not exist on type 'string | number'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "website/design-review/review.js",
+    "code": "TS2339",
+    "count": 12,
+    "reason": "Property 'closest' does not exist on type 'EventTarget'. Property 'focus' does not exist on type 'Element' (2 occurrences). Property 'dataset' does not exist on type 'Element'. Property 'checkValidity' does not exist on type 'Element'. Property 'reportValidity' does not exist on type 'Element'. Property 'reset' does not exist on type 'Element' (2 occurrences). Property 'hidden' does not exist on type 'Element' (4 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "website/src/application.js",
+    "code": "TS2339",
+    "count": 21,
+    "reason": "Property 'action' does not exist on type 'Element'. Property 'name' does not exist on type 'Element'. Property 'elements' does not exist on type 'Element' (4 occurrences). Property 'disabled' does not exist on type 'Element' (4 occurrences). Property 'checked' does not exist on type 'Element' (3 occurrences). Property 'hidden' does not exist on type 'Element' (5 occurrences). Property 'reportValidity' does not exist on type 'Element'. Property 'reset' does not exist on type 'Element'. Property 'focus' does not exist on type 'Element'.",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "website/src/render.mjs",
+    "code": "TS2367",
+    "count": 2,
+    "reason": "This comparison appears to be unintentional because the types 'string[]' and 'string' have no overlap (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  },
+  {
+    "tool": "tsc",
+    "file": "website/src/site.js",
+    "code": "TS2339",
+    "count": 4,
+    "reason": "Property 'focus' does not exist on type 'Element'. Property 'closest' does not exist on type 'EventTarget'. Property 'open' does not exist on type 'HTMLElement' (2 occurrences).",
+    "issue": "ByronDarlison/mentorship-program#6",
+    "expires": "2027-03-31"
+  }
+]
