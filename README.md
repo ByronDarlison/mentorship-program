@@ -14,7 +14,7 @@ Use the local demonstration for fictional applications. Live submissions create 
 
 ## Run it locally
 
-Install Node.js 22 or later, clone this repository, then run:
+Install Node.js 22.19 or later, clone this repository, then run:
 
 ```sh
 npm ci
