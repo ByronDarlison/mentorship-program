@@ -8,7 +8,7 @@ Cloudflare recovery history can remain for 30 days. Backblaze expiry normally re
 
 ## Run and test locally
 
-Install Node.js 22 or later and Git:
+Install Node.js 22.19 or later and Git:
 
 ```sh
 git clone https://github.com/ByronDarlison/mentorship-program.git
